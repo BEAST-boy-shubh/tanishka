@@ -247,6 +247,98 @@ h2{
   .flower-card span{width:60px;height:60px}
   .section{padding:55px 14px}
 }
+/* DREAMY DARK FOREST THEME */
+
+body {
+  background: #10291f;
+  color: #f8f3e5;
+}
+
+.hero {
+  background:
+    radial-gradient(ellipse at 50% 10%, #456b4b, transparent 65%),
+    linear-gradient(145deg, #10291f, #193b2c 55%, #0b2119);
+}
+
+.hero::before,
+.hero::after {
+  background: rgba(130, 166, 112, .17);
+}
+
+.eyebrow {
+  color: #e4d5a8;
+}
+
+h1 {
+  color: #fff9ec;
+  text-shadow: 0 4px 25px #0008;
+}
+
+.hero p {
+  color: #eee9d8;
+}
+
+.section {
+  background: #142e23;
+}
+
+.section:nth-of-type(even) {
+  background: #1b392b;
+}
+
+h2 {
+  color: #e9d9ad;
+}
+
+.description {
+  color: #c1ceb9;
+}
+
+.flower-card {
+  background: #203e2e;
+  border: 1px solid #617b59;
+}
+
+.flower-card small {
+  color: #e2d8bb;
+}
+
+#wish {
+  color: #e9d9ad;
+}
+
+.letter {
+  background: #203b2c;
+  border: 1px solid #687d59;
+  color: #eee9d8;
+}
+
+.letter h2 {
+  color: #f0d9ad;
+}
+
+.signature {
+  color: #e1b8a9;
+}
+
+button {
+  background: #e9dfc4;
+  color: #203b2c;
+  border-color: #e9dfc4;
+}
+
+button:hover {
+  background: #fff9ec;
+}
+
+.footer {
+  background: #10291f;
+  color: #b9c7a9;
+}
+
+#finalSection h1 {
+  color: #e8c99b !important;
+}
 </style>
 </head>
 
